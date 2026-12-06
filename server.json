@@ -90,6 +90,13 @@
           "url": "https://github.com/VitexSoftware"
         },
         "category": "hosting",
+        "topics": [
+          "hosting-management",
+          "dns-management",
+          "email-management",
+          "database-administration",
+          "server-management"
+        ],
         "tags": [
           "ispconfig",
           "hosting",
